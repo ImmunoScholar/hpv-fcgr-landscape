@@ -1,0 +1,100 @@
+# Fcγ receptor balance in head and neck squamous cell carcinoma
+
+## The question
+
+Antibody-based cancer therapies work through Fcγ receptors on myeloid cells. The activating receptors are `FCGR1A`, `FCGR2A` and `FCGR3A`, and they drive phagocytosis and killing. There is
+one inhibitory receptor, `FCGR2B`, and it blocks them. Which way the balance tips should decide
+whether an antibody does anything useful.
+
+We asked how that balance is set in HNSCC. We also asked whether HPV status shifts it, since HPV
+is a strong predictor of both survival and immunotherapy response.
+
+## What we set out to do
+
+Measure activating and inhibitory FcγR expression in myeloid cells from HNSCC patients using
+public single-cell RNA-seq, compare HPV-positive against HPV-negative disease, and establish
+whether the balance differs.
+
+## What we found
+
+**The inhibitory receptor dominates the tumour.** We compared each patient against themselves
+across the two compartments. `FCGR2B` runs **9.18-fold higher in tumour myeloid cells than in that
+same patient's blood**, in all 21 patients (p = 9.5 × 10⁻⁷). The activating receptors barely move,
+and they disagree with each other. `FCGR2A` is up 1.8-fold, `FCGR3A` down 1.6-fold, `FCGR1A` flat.
+
+Myeloid cells in an HNSCC tumour therefore sit in a state that favours inhibition. We predicted
+this before looking, from published work showing that tumour-associated macrophages are
+FcγRIIb-bright under hypoxia. It also matters in practice. FcγRIIb-high macrophages clear
+antibody-coated tumour cells poorly, which bears on why antibody-dependent mechanisms underperform
+here.
+
+**HPV status explains none of it.** This is the second finding. Across four independent cohorts
+it is also the firmer one. Whether you can recover myeloid cells from an HNSCC tumour at all comes
+down to study design rather than biology:
+
+| Cohort | What drives myeloid recovery |
+|---|---|
+| GSE139324 | Anatomical subsite. Healthy tonsil yields the same 5–31 myeloid cells as the "collapsing" HPV+ tonsillar tumours |
+| GSE182227 | Nothing, once subsite is held constant (8.1% vs 7.8%) |
+| GSE226620 | Library batch. A 42-fold difference at p = 0.0001, while HPV gives p = 0.40 |
+| GSE309368 | Sequencing depth, which spans a 4,000-fold range across samples |
+
+Published HPV-versus-HPV myeloid comparisons in HNSCC are therefore reading subsite, batch and
+depth. Check recoverability before attempting one.
+
+**The original HPV comparison needs about 250 patients.** Run between patients, it gave a null
+bounded at d = 1.3, while the real effects sit at d ≤ 0.37. Reaching 80% power would take 250 to
+285 patients. Every HNSCC single-cell cohort with HPV annotation, combined, comes to 60.
+
+The within-patient design is what rescued the project. The same genes in the same patients showed
+nothing when we compared patients to each other. `FCGR2B` moves nine-fold within a patient and is
+invisible between them.
+
+## Open questions
+
+**Replication.** The `FCGR2B` result rests on one cohort. We tried to replicate it in GSE309368,
+which has 8 paired oral-cavity patients. The recoverability gate returned 4 usable pairs against a
+pre-registered floor of 6, so we ran no test. A second cohort needs cell-called matrices with
+comparable depth in blood and tumour.
+
+**Protein and function.** These are transcripts. Whether surface FcγRIIb rises in step, and
+whether phagocytic capacity falls with it, needs flow cytometry and functional assays.
+
+**Whether the shift is HPV-dependent.** Four HPV-positive patients had complete pairs, which
+settles nothing. Oral cavity cancer is almost entirely HPV-negative, so a replication there would
+answer this without needing an HPV contrast.
+
+**Glycan processing.** One enzyme, `MAN2A1`, is 1.57-fold lower in tumour myeloid cells in 20 of
+21 patients. `MGAT1` and `B4GALT1` do not move substantively, so there is no coherent multi-enzyme
+shift. Five of the eight enzymes cannot be tested at all, `FUT8` among them, and `FUT8` is the
+strongest determinant of FcγRIIIa-mediated killing. Nothing here speaks to **IgG** Fc
+glycosylation: those glycans are made by plasma cells, which no cohort here recovers, and reading
+them needs mass spectrometry.
+
+**`FCGR3A` itself.** It is detected in more tumour myeloid cells while contributing less
+expression. The high-expressing blood cells carry a clean non-classical monocyte signature
+(`MS4A7`, `LST1`, `CDKN1C`, `TCF7L2` up, `S100A8/9` down). They form a continuum rather than a
+separable population, so what drives the fall is unresolved.
+
+## How the work is organised
+
+Each stage has a pre-registration frozen before its data was touched, and a checkpoint reporting
+what came back, pass or fail. `CHANGELOG.md` records 21 deviations. Six of those are errors we made
+and corrected, each stating first which way it moved the result. Thresholds are hard-coded in the
+scripts rather than passed as arguments, so they cannot drift.
+
+```
+STAGE0*.md            scoping, cohort selection, re-scoping after failures
+STAGE1_CHECKPOINT.md  recoverability audits, three cohorts, all FAIL
+STAGE2_BLOOD_*.md     between-patient HPV test in blood, bounded null
+STAGE3_PAIRED_*.md    within-patient compartment test, the FCGR2B result
+STAGE4_PERCELL_*.md   FCGR3A follow-up, indeterminate
+STAGE5_REPLICATION_*  replication attempt, not evaluable
+STAGE6_GLYCO_*.md     glycan-processing enzymes, one signal
+scripts/              extraction, classification, frozen tests
+```
+
+Raw data is not redistributed here. Accessions and fetch commands are in the checkpoints.
+
+**Data:** GSE139324, GSE182227, GSE226620, GSE309368 (GEO). Cell classification, QC floors and
+pseudobulk recipe are identical across every stage.

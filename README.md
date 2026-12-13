@@ -64,6 +64,13 @@ whether phagocytic capacity falls with it, needs flow cytometry and functional a
 settles nothing. Oral cavity cancer is almost entirely HPV-negative, so a replication there would
 answer this without needing an HPV contrast.
 
+**Glycan processing.** One enzyme, `MAN2A1`, is 1.57-fold lower in tumour myeloid cells in 20 of
+21 patients. `MGAT1` and `B4GALT1` do not move substantively, so there is no coherent multi-enzyme
+shift. Five of the eight enzymes cannot be tested at all, `FUT8` among them, and `FUT8` is the
+strongest determinant of FcγRIIIa-mediated killing. Nothing here speaks to **IgG** Fc
+glycosylation: those glycans are made by plasma cells, which no cohort here recovers, and reading
+them needs mass spectrometry.
+
 **`FCGR3A` itself.** It is detected in more tumour myeloid cells while contributing less
 expression. The high-expressing blood cells carry a clean non-classical monocyte signature
 (`MS4A7`, `LST1`, `CDKN1C`, `TCF7L2` up, `S100A8/9` down). They form a continuum rather than a
@@ -83,6 +90,7 @@ STAGE2_BLOOD_*.md     between-patient HPV test in blood, bounded null
 STAGE3_PAIRED_*.md    within-patient compartment test, the FCGR2B result
 STAGE4_PERCELL_*.md   FCGR3A follow-up, indeterminate
 STAGE5_REPLICATION_*  replication attempt, not evaluable
+STAGE6_GLYCO_*.md     glycan-processing enzymes, one signal
 scripts/              extraction, classification, frozen tests
 ```
 

@@ -740,3 +740,49 @@ filename from a sample title (404; filenames come from metadata — D-19), and I
 with `python3 -I`, which suppresses user site-packages and so hid the h5py that had just installed
 there. `-I` is right for untrusted data directories but wrong when a dependency lives in
 `~/.local`.
+
+## D-22 — Stage 6 pre-registered: N-glycan processing, EXPLORATORY and non-blind
+
+**Date:** 2026-12-13. **Direction: adds no claim; the expected outcome is trivial or small, and
+that expectation is recorded in the pre-registration itself.** See `STAGE6_GLYCO_PREREG.md`.
+
+Reinstates the glycosylation objective dropped at Gate 0, **but not as IgG Fc glycosylation.** Fc
+glycans are made by plasma cells, which failed every gate (0 of 26 in blood, 1 of 26 in tumour),
+and glycan structures need mass spectrometry. What is testable is **N-glycan processing capacity of
+the myeloid compartment** in the same 21 pairs as the Stage 3 result. The link to the main finding
+is real rather than decorative: FcγRs are N-glycoproteins and FcγRIIIa glycosylation modulates IgG
+affinity.
+
+**Three of eight genes clear a 0.10 detection floor in both compartments** — `MGAT1` (0.350/0.553),
+`B4GALT1` (0.211/0.312), `MAN2A1` (0.108/0.138). The other five, `FUT8` among them, are **not
+evaluable and must never be reported as null**. `FUT8` matters most for IgG effector function and
+is excluded; that has to be stated wherever this is reported.
+
+**Non-blind, and §0 says so.** The mean paired differences were visible while screening detection
+rates (`MGAT1` +0.354, `B4GALT1` −0.162, `MAN2A1` −0.650), so no §4 direction can count as a
+successful prediction. **All three sit below the substantive 1.0 floor and two below the 0.5
+trivial floor**, so the pre-registration records in advance that the likely outcome is trivial.
+
+**Also recorded:** the project title claims IgG Fc glycosylation and should not. Suggested
+replacement in §9.
+
+## D-23 — Stage 6 result: no coherent glyco shift; MAN2A1 is the one signal
+
+**Date:** 2026-12-13. See `STAGE6_GLYCO_CHECKPOINT.md`. 21 pairs, thresholds unmoved.
+
+`MAN2A1` **−0.650 log2 (1.57-fold down) in 20 of 21 patients**, p(BH) = 2.0 × 10⁻⁵, "consistent
+but small". `MGAT1` +0.354 significant but **trivial** by the D-14 floor. `B4GALT1` −0.162,
+not significant. All three moved in the §4 directions, but those were **non-blind** (§0), so no
+prediction credit. §6 required all three significant and ≥ 0.5 for a coherent shift; **not
+reached.**
+
+**The pre-registration predicted this.** §5 recorded in advance that all three differences sat
+below the substantive floor and that *trivial* was the likely verdict. Two of three were trivial.
+
+`FUT8`, `ST6GAL1`, `MGAT2`, `MAN2A2`, `MGAT3` not evaluable (detection < 0.10). **`FUT8` is the
+strongest determinant of FcγRIIIa-mediated killing and cannot be tested here** — stated wherever
+this is reported.
+
+**Standing consequence: the project title's IgG Fc glycosylation claim is not supported and must
+be dropped.** Fc glycans come from plasma cells, which failed every gate, and need mass
+spectrometry. What is supported is one glycan-processing enzyme lower in tumour myeloid cells.
