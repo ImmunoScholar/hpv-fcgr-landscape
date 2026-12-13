@@ -1,0 +1,17 @@
+# <h5 filename>	<GSM>	<patient>	<PBMC|TIL>  -- filenames read from GEO metadata
+GSM9266328_HNSCC1_LD_filtered_feature_bc_matrix.h5	GSM9266328	1	PBMC
+GSM9266329_HNSCC2_LD_filtered_feature_bc_matrix.h5	GSM9266329	2	PBMC
+GSM9266330_HNSCC3_LD_filtered_feature_bc_matrix.h5	GSM9266330	3	PBMC
+GSM9266331_HNSCC4_LD_filtered_feature_bc_matrix.h5	GSM9266331	4	PBMC
+GSM9266332_HNSCC5_LD_filtered_feature_bc_matrix.h5	GSM9266332	5	PBMC
+GSM9266333_HNSCC6_LD_filtered_feature_bc_matrix.h5	GSM9266333	6	PBMC
+GSM9266334_HNSCC7_LD_filtered_feature_bc_matrix.h5	GSM9266334	7	PBMC
+GSM9266335_HNSCC8_LD_filtered_feature_bc_matrix.h5	GSM9266335	8	PBMC
+GSM9266344_HNSCC1_T_filtered_feature_bc_matrix.h5	GSM9266344	1	TIL
+GSM9266345_HNSCC2_T_filtered_feature_bc_matrix.h5	GSM9266345	2	TIL
+GSM9266346_HNSCC3_T_filtered_feature_bc_matrix.h5	GSM9266346	3	TIL
+GSM9266347_HNSCC4_T_filtered_feature_bc_matrix.h5	GSM9266347	4	TIL
+GSM9266348_HNSCC5_T_filtered_feature_bc_matrix.h5	GSM9266348	5	TIL
+GSM9266349_HNSCC6_T_filtered_feature_bc_matrix.h5	GSM9266349	6	TIL
+GSM9266350_HNSCC7_T_filtered_feature_bc_matrix.h5	GSM9266350	7	TIL
+GSM9266351_HNSCC8_T_filtered_feature_bc_matrix.h5	GSM9266351	8	TIL

@@ -1,0 +1,8 @@
+# Raw data is redistributed from GEO and is not ours to host.
+# Re-fetch with scripts/stage1_fetch.sh and the per-stage commands in the checkpoints.
+data/raw/
+results/stage3/paired_pseudobulk.tsv
+results/stage4/percell_fcgr3a.tsv
+__pycache__/
+scripts/__pycache__/
+.Rhistory

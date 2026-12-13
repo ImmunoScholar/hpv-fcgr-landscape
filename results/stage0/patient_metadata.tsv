@@ -1,0 +1,27 @@
+patient	hpv_status	p16_status	tumor_site_raw	site_class	sens_group	site_ambiguous	stage	node	sex	age	n_samples	sample_titles
+HNSCC_1	HPV-	p16-	Oral cavity	non-oropharynx	other_oral	no	T1	N2B	Male	45	2	HNSCC_1_PBMC;HNSCC_1_TIL
+HNSCC_2	HPV-	p16-	Floor of mouth	non-oropharynx	other_oral	no	T4	N0	Male	50	2	HNSCC_2_PBMC;HNSCC_2_TIL
+HNSCC_3	HPV-	p16-	Floor of mouth	non-oropharynx	other_oral	no	T4	N0	Female	66	2	HNSCC_3_PBMC;HNSCC_3_TIL
+HNSCC_4	HPV-	p16-	Buccal mucosa	non-oropharynx	other_oral	no	T4	N1	Male	48	2	HNSCC_4_PBMC;HNSCC_4_TIL
+HNSCC_5	HPV-	p16-	Tongue	non-oropharynx	tongue	yes	T3	N2B	Male	45	2	HNSCC_5_PBMC;HNSCC_5_TIL
+HNSCC_6	HPV-	p16-	Larynx	non-oropharynx	laryngeal	no	T4	N2C	Male	43	2	HNSCC_6_PBMC;HNSCC_6_TIL
+HNSCC_7	HPV-	p16-	Lower gum	non-oropharynx	other_oral	no	T4	N3B	Male	74	2	HNSCC_7_PBMC;HNSCC_7_TIL
+HNSCC_8	HPV-	p16-	Tongue	non-oropharynx	tongue	yes	T3	N2A	Female	60	2	HNSCC_8_PBMC;HNSCC_8_TIL
+HNSCC_9	HPV-	p16-	Oral cavity	non-oropharynx	other_oral	no	TX	NX	Male	80	2	HNSCC_9_PBMC;HNSCC_9_TIL
+HNSCC_10	HPV-	p16-	Tongue	non-oropharynx	tongue	yes	T3	N2B	Male	56	2	HNSCC_10_PBMC;HNSCC_10_TIL
+HNSCC_11	HPV-	p16-	Tongue	non-oropharynx	tongue	yes	T3	N3B	Female	57	2	HNSCC_11_PBMC;HNSCC_11_TIL
+HNSCC_12	HPV-	p16-	Tongue	non-oropharynx	tongue	yes	T3	N0	Male	35	2	HNSCC_12_PBMC;HNSCC_12_TIL
+HNSCC_13	HPV-	p16-	Supraglottis	non-oropharynx	laryngeal	no	T3	N0	Male	62	2	HNSCC_13_PBMC;HNSCC_13_TIL
+HNSCC_14	HPV-	p16-	Mandable	non-oropharynx	other_oral	no	T4A	N2C	Female	77	2	HNSCC_14_PBMC;HNSCC_14_TIL
+HNSCC_15	HPV-	p16-	Tongue	non-oropharynx	tongue	yes	T3	N0	Female	75	2	HNSCC_15_PBMC;HNSCC_15_TIL
+HNSCC_16	HPV-	p16-	Tongue	non-oropharynx	tongue	yes	T3	N0	Male	55	2	HNSCC_16_PBMC;HNSCC_16_TIL
+HNSCC_17	HPV-	p16-	Buccal mucosa	non-oropharynx	other_oral	no	T2	N0	Male	80	2	HNSCC_17_PBMC;HNSCC_17_TIL
+HNSCC_18	HPV-	p16-	Floor of mouth	non-oropharynx	other_oral	no	T2	N1	Female	69	2	HNSCC_18_PBMC;HNSCC_18_TIL
+HNSCC_19	HPV+	p16+	Base of tongue	oropharynx	oropharynx	no	T2	N2B	Male	68	2	HNSCC_19_PBMC;HNSCC_19_TIL
+HNSCC_20	HPV+	p16+	Base of tongue	oropharynx	oropharynx	no	T1	N2B	Male	62	2	HNSCC_20_PBMC;HNSCC_20_TIL
+HNSCC_21	HPV+	p16+	Base of tongue	oropharynx	oropharynx	no	T1	N2A	Male	49	2	HNSCC_21_PBMC;HNSCC_21_TIL
+HNSCC_22	HPV+	p16+	Tonsil	oropharynx	oropharynx	no	T2	N1	Male	66	2	HNSCC_22_PBMC;HNSCC_22_TIL
+HNSCC_23	HPV+	p16+	Tongue	non-oropharynx	tongue	yes	T4	N1	Male	61	2	HNSCC_23_PBMC;HNSCC_23_TIL
+HNSCC_24	HPV+	p16+	Base of tongue	oropharynx	oropharynx	no	T1	N1	Male	52	2	HNSCC_24_PBMC;HNSCC_24_TIL
+HNSCC_25	HPV+	p16+	Tonsil	oropharynx	oropharynx	no	T2	N0	Male	75	2	HNSCC_25_PBMC;HNSCC_25_TIL
+HNSCC_26	HPV+	p16+	Tonsil	oropharynx	oropharynx	no	T1	N1	Male	59	2	HNSCC_26_PBMC;HNSCC_26_TIL
