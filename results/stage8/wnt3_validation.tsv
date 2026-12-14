@@ -1,0 +1,6 @@
+test	gene_x	gene_y	rho	p
+H1	WNT3	B4GALT1	-0.28	0.3759
+H2 control	B4GALT1	ST6GAL1	-0.063	0.8502
+H3 control	WNT3	MZB1	-0.238	0.4572
+extra	WNT3	FUT8	-0.392	0.212
+extra	WNT3	MGAT1	0.168	0.6023

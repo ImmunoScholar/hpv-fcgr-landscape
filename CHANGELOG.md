@@ -894,3 +894,25 @@ and that study are comparable at all.
 
 The unverified "Wiggins" reference remains unverified and unused; agreed it must not enter a
 manuscript without exact publication details.
+
+## D-28 — Stage 8: WNT3–B4GALT1 check is UNINFORMATIVE; positive control failed
+
+**Date:** 2026-12-14. See `STAGE8_WNT3_CHECKPOINT.md`. **Direction: establishes nothing in either
+direction.**
+
+H1 `WNT3` vs `B4GALT1`: rho = −0.280, p = 0.376. **But H2, the positive control, also failed** —
+`B4GALT1` vs `ST6GAL1`, two established IgG-glycan enzymes acting in sequence, gave **rho = −0.063,
+p = 0.850**. A design that cannot recover that correlation cannot exclude the one it was built to
+test, so **H1's null is uninterpretable rather than negative.**
+
+Causes: n = 12, narrow dynamic range (`B4GALT1` 205–459 CPM, `ST6GAL1` 395–601), and `WNT3` barely
+expressed at median **5.31 CPM** (min 0.99), where rank correlation is noise-driven.
+
+**The transcript–glycan arm was never tested** — IgG galactosylation values are not in GEO and
+require the supplement of PMID 42667654.
+
+**Defect recorded:** the printed group tally read `Lean 4, Obese_T2D 8` because `"T2D" in filename`
+also matches `Obese_non_T2D`. Group labels are not used in any correlation, so no result changes,
+but the substring test should have been anchored.
+
+**Recommendation: drop `WNT3`.** Prioritise `B4GALT1` and `ST6GAL1`.
