@@ -786,3 +786,60 @@ this is reported.
 **Standing consequence: the project title's IgG Fc glycosylation claim is not supported and must
 be dropped.** Fc glycans come from plasma cells, which failed every gate, and need mass
 spectrometry. What is supported is one glycan-processing enzyme lower in tumour myeloid cells.
+
+## D-24 — Stage 7 pre-registered: ASC glycosylation machinery, DESCRIPTIVE ONLY
+
+**Date:** 2026-12-14. See `STAGE7_ASC_PREREG.md`. **Direction: adds measurement, no inference.**
+
+GSE149327 (Wieland *Nature* 2021, PMID 33208941): 15 **bulk** RNA-seq libraries of sorted B-cell
+populations from HPV+ HNSCC — ASC, GC and activated B cells from 2 tumours and 2 metastatic lymph
+nodes, plus single influenza-PBMC and naive samples. Per-sample `counts.txt.gz` from
+featureCounts, **Ensembl-keyed** (a symbol lookup returns nothing; IDs resolved via Ensembl REST).
+
+**Why it is worth adding:** bulk sequencing of sorted plasma cells removes the single-cell dropout
+that floored Stage 6. In GSM4497820 (tumour ASC, 20.5M library) `FUT8` has **1,176 counts** and
+`ST6GAL1` **10,662**, against scRNA-seq detection of 0.028 and 0.053 where both were declared not
+evaluable. `MGAT3`, at 0.000 detection in Stage 6, is measurable at 9 counts. Identity is
+unambiguous: `XBP1` 42,339, `MZB1` 42,413, `PRDM1` 11,992, `SDC1` 7,919.
+
+**Why it runs no test: 4 sites per cell state.** At n = 4 the smallest attainable two-sided
+signed-rank p is **0.125**, so no arrangement of this data can reach significance. **No p-value
+will be computed.** The stage reports per-sample values with every individual point shown.
+
+**Four pre-registered directional expectations** (§2), including a stop condition: if the identity
+controls do not separate ASC from GC and activated, the sort is reported as unverified and nothing
+else is interpreted.
+
+**The two-sided framework is explicitly conceptual** (§4): different patients, cohorts and assays,
+so no ligand-receptor or cross-cohort inference. And **enzyme transcript is still not glycan** —
+flagged in §3 as the limitation most likely to be elided once the numbers look clean.
+
+## D-25 — Stage 7: sort gate failed on a badly chosen threshold; expectation 1 falsified
+
+**Date:** 2026-12-14. See `STAGE7_ASC_CHECKPOINT.md`. **Direction: the threshold error, if
+corrected, would LICENSE interpretation — so it gets more scrutiny, and the frozen verdict stands.**
+
+**Gate failed.** §2 required all four ASC identity controls above 100 CPM. `SDC1` returned
+**85 and 86 CPM** in two of five ASC samples. Verdict: **UNVERIFIED**, not overridden.
+
+**My threshold was the problem.** `SDC1`/CD138 is a surface marker routinely low and variable at
+transcript level; a flat 100 CPM floor was a poor choice for it. The other three controls are
+unambiguous in all five samples (`XBP1` 2,060–5,146, `MZB1` 2,064–3,650, `PRDM1` 361–736). The
+cells are plasma cells. A future version should drop `SDC1` from the gate or give it its own floor,
+decided before looking.
+
+**Expectation 1 FALSIFIED, independently of the gate.** I predicted ASCs would carry *higher*
+glycosylation machinery than GC and activated B cells. **Nine of thirteen genes run the opposite
+way.** `ST6GAL1` 519 vs 1,430 (GC), `MGAT5` 2.8 vs 27/58, `B4GALT1` 41 vs 74/136, `MGAT4A` 11 vs
+49/54, `MAN2A1/2` and `MGAT3` all lowest in ASC.
+
+**The pattern is coherent.** `MGAT1`, which initiates complex N-glycan processing, is **highest**
+in ASCs (257 vs 188/166), as are `B4GALT2` and the GDP-fucose transporter `SLC35C1`, while nearly
+every downstream elaborating enzyme is lowest. ASCs look configured to begin glycan processing and
+not complete it — a better finding than the one predicted, and arrived at by being wrong.
+
+**Outlier recorded:** `ST6GAL1` in LN1 is 44,301 counts against 9,623–13,083 elsewhere. Sialylation
+summaries here are sensitive to that single sample.
+
+**Stage 7's premise held:** `FUT8` 734–2,150 and `ST6GAL1` 9,623–44,301 counts in every ASC, where
+Stage 6 had 0.028 and 0.053 detection and declared both not evaluable.

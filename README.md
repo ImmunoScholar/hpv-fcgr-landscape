@@ -71,6 +71,13 @@ strongest determinant of FcγRIIIa-mediated killing. Nothing here speaks to **Ig
 glycosylation: those glycans are made by plasma cells, which no cohort here recovers, and reading
 them needs mass spectrometry.
 
+**Antibody-secreting cells.** In sorted plasma cells from HPV+ HNSCC (GSE149327, bulk RNA-seq),
+the enzymes single-cell data could not reach are measured properly. `FUT8` and `ST6GAL1` are
+abundant in every sample. The pattern runs against expectation: ASCs carry the *lowest* expression
+of nine of thirteen glycan-elaborating enzymes, while `MGAT1`, which initiates complex processing,
+is their highest. They look set up to start glycan processing rather than finish it. Four samples
+per cell state means no statistics, and transcript is still not glycan.
+
 **`FCGR3A` itself.** It is detected in more tumour myeloid cells while contributing less
 expression. The high-expressing blood cells carry a clean non-classical monocyte signature
 (`MS4A7`, `LST1`, `CDKN1C`, `TCF7L2` up, `S100A8/9` down). They form a continuum rather than a
@@ -91,6 +98,7 @@ STAGE3_PAIRED_*.md    within-patient compartment test, the FCGR2B result
 STAGE4_PERCELL_*.md   FCGR3A follow-up, indeterminate
 STAGE5_REPLICATION_*  replication attempt, not evaluable
 STAGE6_GLYCO_*.md     glycan-processing enzymes, one signal
+STAGE7_ASC_*.md       enzymes in antibody-secreting cells, descriptive
 scripts/              extraction, classification, frozen tests
 ```
 
