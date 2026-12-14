@@ -106,7 +106,8 @@ the paired within-patient quantification.
 
 # Stage 9c — common-reference cell states (added 2026-12-14)
 
-**Verdict: `NOT EXPLAINED BY COMPOSITION`. This is the definitive version of the control.**
+**Verdict: `NOT EXPLAINED BY COARSE COMPOSITION`. This is the strictest version of the control
+available in this dataset, not proof that composition is eliminated.**
 
 Stage 9b z-scored marker scores **within each sample**, so "macrophage-like" in blood was not
 defined on the same scale as in tumour — the strata were not comparable across the compartments
@@ -131,9 +132,20 @@ inside both groups.
 **The effect is stronger in macrophage-like cells** (7.36× and 20/20, against 4.32× and 19/20), so
 the two are not equivalent. The increase is present in both and larger in one.
 
-**What remains unchanged:** state assignment by relative marker enrichment partitions the
-compartment but does not establish two discrete populations, so this concerns composition as an
-explanation, not cell identity (`CHANGELOG.md` D-1). No compositional fraction is claimed — the
+## Three limits that survive Stage 9c
+
+1. **These are marker-defined partitions, not validated cell identities.** Each cell goes to
+   whichever standardised score is higher. That produces two comparable analytical groups; it does
+   not establish two discrete biological populations (`CHANGELOG.md` D-1).
+2. **Finer cell-state differences are not excluded.** Within either group, tumour and blood cells may
+   still differ in activation, differentiation or inflammatory state, any of which could affect
+   `FCGR2B`. A two-way marker partition cannot rule that out. **This is the strongest remaining
+   alternative explanation**, and it would require joint clustering or reference mapping to address.
+3. **The result is unreplicated.** GSE309368 did not meet the pre-registered cell-recovery gate
+   (4 pairs against a floor of 6), so the replication test **was not possible** — which is not the
+   same as having failed. This remains a single-cohort finding.
+
+**What remains unchanged:** No compositional fraction is claimed — the
 three fold changes (9.18 unstratified, 4.32, 7.36) come from different cell subsets and are not a
 decomposition. Transcript abundance only; one cohort; unreplicated; CD45-sorted; cross-sectional;
 `FCGR2B` blood detection is low, so detection rates accompany any fold change. `FCGR2B` in HNSCC

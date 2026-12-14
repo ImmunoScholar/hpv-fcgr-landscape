@@ -23,8 +23,10 @@ stratum (Stage 9), against 9.18-fold unstratified. Defining cell states **once o
 across all 52 samples** (Stage 9c), so states are directly comparable between compartments, the
 increase holds in both: **4.32-fold in monocyte-like cells (19/20 patients) and 7.36-fold in
 macrophage-like cells (20/20)**. The compositional shift is real — tumour myeloid cells are more
-macrophage-like — **but `FCGR2B` rises within each state separately, so a proportion shift cannot
-explain it.** No compositional fraction is claimed: these fold changes come from different cell
+macrophage-like — **but `FCGR2B` rises within each state separately, so a shift in their proportions cannot
+explain it.** Coarse composition is ruled out rather than composition in general: finer differences
+in activation or differentiation state between tumour and blood cells remain possible, and this
+stays a single-cohort, transcript-level finding. No compositional fraction is claimed: these fold changes come from different cell
 subsets and are not a decomposition.
 `FCGR2B` expression in HNSCC tumour myeloid cells is already described in the literature; what is
 added here is a paired within-patient quantification. We compared each patient against themselves

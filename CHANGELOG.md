@@ -1036,3 +1036,26 @@ equivalent.
 is about composition as an explanation, not cell identity (D-1). **No compositional fraction
 claimed** — 9.18, 4.32 and 7.36 come from different subsets. Transcript only; one cohort;
 unreplicated. Prior literature already reports `FCGR2B` in HNSCC tumour myeloid cells.
+
+## D-33 — Stage 9c verdict narrowed; residual cell-state confounding recorded
+
+**Date:** 2026-12-14. **Direction: weakens the claim.**
+
+"Definitive version of the control" and `NOT EXPLAINED BY COMPOSITION` overstated it. The verdict is
+now **`NOT EXPLAINED BY COARSE COMPOSITION`** — the strictest control this dataset allows, not proof
+that composition is eliminated.
+
+Three limits recorded explicitly in the checkpoint, the second newly:
+
+1. Marker-defined **partitions, not validated identities**. Two comparable analytical groups, not two
+   demonstrated biological populations (D-1).
+2. **Finer cell-state differences are not excluded.** Within either group, tumour and blood cells may
+   differ in activation, differentiation or inflammatory state, any of which could drive `FCGR2B`.
+   **This is now the strongest remaining alternative explanation**; addressing it needs joint
+   clustering or reference mapping, not a two-way marker partition.
+3. **Unreplicated.** GSE309368 missed the pre-registered gate (4 pairs vs a floor of 6), so
+   replication **was not possible** rather than failed. Single-cohort finding.
+
+Novelty position unchanged: `FCGR2B` in HNSCC tumour myeloid cells is already described. The
+contribution is the paired within-patient quantification and its persistence within shared
+marker-defined states.
