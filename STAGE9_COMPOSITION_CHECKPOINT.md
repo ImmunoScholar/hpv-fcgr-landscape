@@ -101,3 +101,41 @@ on different cell subsets from the unstratified 9.18 and are not a decomposition
 `FCGR2B` blood detection is low, so detection rates must accompany any fold change. And `FCGR2B`
 expression in HNSCC tumour myeloid cells is already in the literature — the contribution here is
 the paired within-patient quantification.
+
+---
+
+# Stage 9c — common-reference cell states (added 2026-12-14)
+
+**Verdict: `NOT EXPLAINED BY COMPOSITION`. This is the definitive version of the control.**
+
+Stage 9b z-scored marker scores **within each sample**, so "macrophage-like" in blood was not
+defined on the same scale as in tumour — the strata were not comparable across the compartments
+being compared. Stage 9c pools **every myeloid cell from all 52 samples**, computes one mean and sd
+per score across that pool (`mac` 0.3395 ± 0.7501, `mono` 2.1876 ± 1.2552), and assigns states
+against those common statistics. Cell states are therefore **jointly defined and directly
+comparable between compartments.**
+
+| Shared state | patients | mean diff (log2) | fold | dz | p | up |
+|---|---|---|---|---|---|---|
+| monocyte-like | 20 | +2.110 | **4.32×** | +1.27 | 2.0 × 10⁻⁴ | 19/20 |
+| macrophage-like | 20 | +2.881 | **7.36×** | +2.97 | 1.9 × 10⁻⁶ | **20/20** |
+
+Both substantive by the D-14 floor. One patient fewer than Stage 9b, which reassigns cells.
+
+**The compositional shift is real, and it is not the explanation.** The state proportions do move
+between compartments — monocyte-like median 383 cells in blood against 98 in tumour, macrophage-like
+130 against 238 — confirming tumour myeloid cells are more macrophage-like. **`FCGR2B` nonetheless
+rises within each state separately.** A proportion shift cannot produce an increase that is present
+inside both groups.
+
+**The effect is stronger in macrophage-like cells** (7.36× and 20/20, against 4.32× and 19/20), so
+the two are not equivalent. The increase is present in both and larger in one.
+
+**What remains unchanged:** state assignment by relative marker enrichment partitions the
+compartment but does not establish two discrete populations, so this concerns composition as an
+explanation, not cell identity (`CHANGELOG.md` D-1). No compositional fraction is claimed — the
+three fold changes (9.18 unstratified, 4.32, 7.36) come from different cell subsets and are not a
+decomposition. Transcript abundance only; one cohort; unreplicated; CD45-sorted; cross-sectional;
+`FCGR2B` blood detection is low, so detection rates accompany any fold change. `FCGR2B` in HNSCC
+tumour myeloid cells is already described in the literature; the contribution is the paired
+within-patient quantification under jointly defined cell states.

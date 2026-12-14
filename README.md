@@ -19,12 +19,13 @@ whether the balance differs.
 
 **`FCGR2B` transcript abundance is far higher in tumour myeloid cells.** Holding marker profile
 constant, the increase persists at **6.46-fold in 21 of 21 patients** within the monocyte-like
-stratum (Stage 9), against 9.18-fold unstratified. A corrected classification (Stage 9b), z-scoring marker
-scores across cells, makes **both** pre-registered strata evaluable and finds the increase in
-**21 of 21 patients in each** — 11.80-fold in monocyte-like and 7.17-fold in macrophage-like cells.
-**The increase is present within each marker-defined population separately, so it cannot arise from
-a shift in their proportions.** No compositional fraction is claimed: the stratified and
-unstratified fold changes come from different cell subsets and are not a decomposition.
+stratum (Stage 9), against 9.18-fold unstratified. Defining cell states **once on a common reference pooled
+across all 52 samples** (Stage 9c), so states are directly comparable between compartments, the
+increase holds in both: **4.32-fold in monocyte-like cells (19/20 patients) and 7.36-fold in
+macrophage-like cells (20/20)**. The compositional shift is real — tumour myeloid cells are more
+macrophage-like — **but `FCGR2B` rises within each state separately, so a proportion shift cannot
+explain it.** No compositional fraction is claimed: these fold changes come from different cell
+subsets and are not a decomposition.
 `FCGR2B` expression in HNSCC tumour myeloid cells is already described in the literature; what is
 added here is a paired within-patient quantification. We compared each patient against themselves
 across the two compartments. `FCGR2B` runs **9.18-fold higher in tumour myeloid cells than in that

@@ -1011,3 +1011,28 @@ discrete populations exist, so this concerns **composition as an explanation**, 
 different subsets from the unstratified 9.18 and are not a decomposition. Transcript only; one
 cohort; unreplicated. `FCGR2B` in HNSCC tumour myeloid cells is already described in the literature;
 the contribution is the paired within-patient quantification.
+
+## D-32 — Stage 9c: common-reference states; composition is not the explanation
+
+**Date:** 2026-12-14. **Direction: strengthens the central result, so the method was corrected
+first.** See `STAGE9_COMPOSITION_CHECKPOINT.md` (Stage 9c).
+
+Stage 9b's weakness: marker scores were z-scored **within each sample**, so strata were not on a
+common scale across the compartments being compared. Stage 9c pools all 52 samples' myeloid cells,
+derives one reference per score (`mac` 0.3395 ± 0.7501, `mono` 2.1876 ± 1.2552), and assigns states
+against it, giving **jointly defined, directly comparable cell states**.
+
+**`FCGR2B` is higher in tumour within both shared states:** monocyte-like +2.110 log2 (4.32-fold,
+dz = +1.27, p = 2.0 × 10⁻⁴, 19/20) and macrophage-like +2.881 log2 (7.36-fold, dz = +2.97,
+p = 1.9 × 10⁻⁶, **20/20**). Both substantive by D-14. 20 patients per state.
+
+**The compositional shift is confirmed and is not the explanation.** State proportions do differ by
+compartment — monocyte-like 383 cells in blood vs 98 in tumour, macrophage-like 130 vs 238 — yet
+`FCGR2B` rises inside each state separately. **A proportion shift cannot produce an increase present
+within both groups.** The effect is larger in macrophage-like cells, so the states are not
+equivalent.
+
+**Limits retained:** relative-enrichment assignment does not establish discrete populations, so this
+is about composition as an explanation, not cell identity (D-1). **No compositional fraction
+claimed** — 9.18, 4.32 and 7.36 come from different subsets. Transcript only; one cohort;
+unreplicated. Prior literature already reports `FCGR2B` in HNSCC tumour myeloid cells.
