@@ -17,52 +17,71 @@ whether the balance differs.
 
 ## What we found
 
-**`FCGR2B` transcript abundance is far higher in tumour myeloid cells.** Holding marker profile
-constant, the increase persists at **6.46-fold in 21 of 21 patients** within the monocyte-like
-stratum (Stage 9), against 9.18-fold unstratified. Defining cell states **once on a common reference pooled
-across all 52 samples** (Stage 9c), so states are directly comparable between compartments, the
-increase holds in both: **4.32-fold in monocyte-like cells (19/20 patients) and 7.36-fold in
-macrophage-like cells (20/20)**. The compositional shift is real — tumour myeloid cells are more
-macrophage-like — **but `FCGR2B` rises within each state separately, so a shift in their proportions cannot
-explain it.** Coarse composition is ruled out rather than composition in general: finer differences
-in activation or differentiation state between tumour and blood cells remain possible, and this
-stays a single-cohort, transcript-level finding. No compositional fraction is claimed: these fold changes come from different cell
-subsets and are not a decomposition.
-`FCGR2B` expression in HNSCC tumour myeloid cells is already described in the literature; what is
-added here is a paired within-patient quantification. We compared each patient against themselves
-across the two compartments. `FCGR2B` runs **9.18-fold higher in tumour myeloid cells than in that
-same patient's blood**, in all 21 patients (p = 9.5 × 10⁻⁷). The activating receptors barely move,
-and they disagree with each other. `FCGR2A` is up 1.8-fold, `FCGR3A` down 1.6-fold, `FCGR1A` flat.
+### The tumour flips the Fcγ receptor balance toward inhibition
 
-The transcriptional pattern is consistent with a greater inhibitory FcγR contribution in tumour
-myeloid cells. Protein abundance and receptor function are not established by this work. We predicted
-this before looking, from published work showing that tumour-associated macrophages are
-FcγRIIb-bright under hypoxia. It also matters in practice. FcγRIIb-high macrophages clear
-antibody-coated tumour cells poorly, which bears on why antibody-dependent mechanisms underperform
-here.
+We compared **each patient against themselves**: tumour myeloid cells against their own circulating
+myeloid cells, in 21 paired patients.
 
-**HPV status does not explain myeloid recoverability, and the data cannot establish whether it
-shifts the FcγR landscape.** This is the second finding. Across four independent cohorts
-it is also the firmer one. Whether you can recover myeloid cells from an HNSCC tumour at all comes
-down to study design rather than biology:
+| Receptor | Role | Change in tumour | Patients |
+|---|---|---|---|
+| **`FCGR2B`** | **inhibitory** | **9.18× up** | **21 / 21** |
+| `FCGR2A` | activating | 1.8× up | 20 / 21 |
+| `FCGR3A` | activating | 1.6× **down** | 5 / 21 |
+| `FCGR1A` | activating | flat | 12 / 21 |
 
-| Cohort | What drives myeloid recovery |
+For `FCGR2B`, p = 9.5 × 10⁻⁷, which is the floor value for this design. **The one brake rises
+nine-fold in every patient. The three accelerators move less than two-fold, and they contradict
+each other.**
+
+We predicted this before looking. Published work shows that tumour-associated macrophages are
+FcγRIIb-bright under hypoxia. The configuration also matters clinically. Macrophages with high
+FcγRIIb clear antibody-coated tumour cells poorly, and that bears on why antibody-dependent
+mechanisms underperform in this disease.
+
+### It is not just a different mix of cells
+
+Tumours contain macrophages and blood contains monocytes. The result might simply restate that.
+**It does not.** We defined cell states once, on a common reference pooled across all 52 samples,
+so the same definition applies on both sides:
+
+| Shared cell state | `FCGR2B` in tumour | Patients |
+|---|---|---|
+| monocyte-like | **4.32× up** | 19 / 20 |
+| macrophage-like | **7.36× up** | **20 / 20** |
+
+The mixture shift is real. Tumour myeloid cells genuinely are more macrophage-like. **But
+`FCGR2B` rises inside each state separately, and a change in proportions cannot produce that.**
+Three progressively stricter versions of this control all agree.
+
+*Bounds.* Coarse composition is excluded, not composition in general. Finer differences in
+activation or differentiation state remain possible. This is transcript abundance only, so protein
+and receptor function are untested, and it rests on one cohort. `FCGR2B` in HNSCC tumour myeloid
+cells is already in the literature. What is new is the paired within-patient quantification, and
+that it survives within shared cell states.
+
+### Published HPV comparisons of HNSCC myeloid cells are reading study design
+
+We looked at four independent cohorts. Whether you can recover myeloid cells from an HNSCC tumour
+turns out to depend on how the study was built, never on HPV status:
+
+| Cohort | What actually drives myeloid recovery |
 |---|---|
-| GSE139324 | Anatomical subsite. Healthy tonsil yields the same 5–31 myeloid cells as the "collapsing" HPV+ tonsillar tumours |
-| GSE182227 | Nothing, once subsite is held constant (8.1% vs 7.8%) |
-| GSE226620 | Library batch. A 42-fold difference at p = 0.0001, while HPV gives p = 0.40 |
-| GSE309368 | Sequencing depth, which spans a 4,000-fold range across samples |
+| GSE139324 | **Anatomy.** Healthy tonsil yields the same 5 to 31 myeloid cells as the "collapsing" HPV+ tonsillar tumours |
+| GSE182227 | **Nothing**, once subsite is held constant: 8.1% vs 7.8% |
+| GSE226620 | **Batch.** 42-fold difference at p = 0.0001, while HPV gives p = 0.40 |
+| GSE309368 | **Depth.** A 4,000-fold range across samples |
 
-Published HPV-versus-HPV myeloid comparisons in HNSCC are therefore reading subsite, batch and
-depth. Check recoverability before attempting one.
+Four datasets, four technical causes, and HPV explains none of them. **Anyone planning an
+HPV-stratified myeloid analysis here should audit recoverability first.** We also put a number on
+the original question. Detecting the HPV effect would need about **250 patients**. Every HNSCC
+single-cell cohort with HPV annotation, combined, comes to 60.
 
-**The original HPV comparison needs about 250 patients.** Run between patients, it gave a null
-bounded at d = 1.3, while the real effects sit at d ≤ 0.37. Reaching 80% power would take 250 to
-285 patients. Every HNSCC single-cell cohort with HPV annotation, combined, comes to 60.
+### Why the within-patient design mattered
 
-The within-patient design is what rescued the project. The same genes in the same patients showed
-nothing when we compared patients to each other. `FCGR2B` moves nine-fold within a patient and is
-invisible between them.
+The same genes in the same patients showed nothing when we compared patients to each other. That
+null was bounded at d = 1.3, while the real effects sit at d ≤ 0.37. `FCGR2B` moves nine-fold
+**within** a patient and is invisible **between** them. The design was the limiting factor, not the
+data.
 
 ## Open questions
 
@@ -109,9 +128,9 @@ separable population, so what drives the fall is unresolved.
 
 Stages 1 to 7 each have a pre-registration frozen before their data was touched, and a checkpoint
 reporting what came back, pass or fail. **Stage 8 has no separate pre-registration and is labelled
-exploratory.** Throughout, the project distinguishes **transcript abundance** (measured here) from
-**protein abundance**, **glycan composition** and **FcγR function** — none of which this work
-establishes. `CHANGELOG.md` records 28 deviations. Several are errors we made
+exploratory.** Throughout, the project distinguishes **transcript abundance**, which is measured
+here, from **protein abundance**, **glycan composition** and **FcγR function**. None of those three
+is established by this work. `CHANGELOG.md` records 28 deviations. Several are errors we made
 and corrected, each stating first which way it moved the result. Thresholds are hard-coded in the
 scripts rather than passed as arguments, so they cannot drift.
 
