@@ -960,3 +960,28 @@ evidence matrix added to the file list; the "every stage has a frozen pre-regist
 corrected.
 
 **GSE270270 is an obesity cohort** and cannot validate an HPV-specific mechanism.
+
+## D-30 — Stage 9: the FCGR2B increase is not explained by composition
+
+**Date:** 2026-12-14. See `STAGE9_COMPOSITION_CHECKPOINT.md`. **Direction: this strengthens the
+Stage 3 result, which is a reason for more scrutiny of the method, not less.**
+
+**Within a single marker-matched stratum, `FCGR2B` is 6.46-fold higher in tumour than blood in
+21 of 21 patients** (mean diff +2.691 log2, dz = +2.58, p = 9.54 × 10⁻⁷, substantive by D-14).
+The compositional explanation — that Stage 3 merely restated tumours containing macrophages — does
+not hold. **The fall from 9.18 to 6.46 indicates composition contributes about a third of the
+original fold change and not the rest.**
+
+**The stratification only half-worked, and that is recorded rather than glossed.** **No patient had
+≥ 30 macrophage-like cells in both compartments; that stratum is empty.** The likely cause is my
+scoring rule: `S100A8` and `S100A9` are among the most abundant myeloid transcripts, so a mean-CP10K
+score over `FCN1`/`S100A8`/`S100A9`/`SELL`/`VCAN` nearly always exceeds one over
+`C1QA`/`C1QB`/`APOE`/`TREM2`/`MRC1`. The rule compares absolute magnitudes rather than relative
+enrichment and is biased to the monocyte set by construction. A corrected version would z-score each
+set across cells or assign by rank. **Not changed retrospectively.**
+
+So the planned two-stratum comparison did not run; what ran was a within-dominant-stratum
+comparison. It still answers the compositional question, since the compared cells are matched on ten
+markers, but **nothing here covers macrophage-like cells.**
+
+**No monocyte-versus-macrophage identity claim is made** (D-1 stands).

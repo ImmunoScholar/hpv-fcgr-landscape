@@ -17,7 +17,10 @@ whether the balance differs.
 
 ## What we found
 
-**`FCGR2B` transcript abundance is far higher in tumour myeloid cells.** We compared each patient against themselves
+**`FCGR2B` transcript abundance is far higher in tumour myeloid cells, and not because of cell
+composition.** Holding marker profile constant across ten monocyte and macrophage markers, the
+increase persists at **6.46-fold in 21 of 21 patients** (Stage 9), against 9.18-fold unstratified —
+so composition contributes roughly a third of the fold change and not the rest. We compared each patient against themselves
 across the two compartments. `FCGR2B` runs **9.18-fold higher in tumour myeloid cells than in that
 same patient's blood**, in all 21 patients (p = 9.5 × 10⁻⁷). The activating receptors barely move,
 and they disagree with each other. `FCGR2A` is up 1.8-fold, `FCGR3A` down 1.6-fold, `FCGR1A` flat.
