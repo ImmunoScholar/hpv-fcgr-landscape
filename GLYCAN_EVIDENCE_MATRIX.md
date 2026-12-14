@@ -17,17 +17,18 @@ memory** — see §3.
 | `ST6GAL1` | α2,6-sialyltransferase; caps galactose with **sialic acid** | **Sialylation** | **Yes.** Sole enzyme for α2,6-sialylation of IgG Fc; sialylation is linked to reduced FcγR affinity | needs verification | 519 | **Yes, bulk only** (0.053) |
 | `MGAT3` | GlcNAc-transferase III; adds the **bisecting GlcNAc** | **Bisection**; also blocks further branching | **Yes.** Bisecting GlcNAc sterically prevents core fucosylation, indirectly raising ADCC | needs verification | 4.8 | **Bulk only, and low** (0.000 in scRNA-seq; 4.8 CPM) |
 | `MGAT1` | GlcNAc-transferase I; **initiates** complex-type processing | Gatekeeper for all complex Fc glycans | **Yes.** Loss blocks complex N-glycan synthesis entirely | needs verification | **257** | **Yes, bulk and single-cell** (0.350/0.553) |
-| `MGAT2` | GlcNAc-transferase II; builds the **second antenna** | Biantennary structure | **Yes** | 1.9 | **Marginal** (0.071/0.220 single-cell; 1.9 CPM) |
+| `MGAT2` | GlcNAc-transferase II; builds the **second antenna** | Biantennary structure | **Yes** | needs verification | 1.9 | **Marginal** (0.071/0.220 single-cell; 1.9 CPM) |
 | `MAN2A1` | α-mannosidase II; **trims mannose** before branching | Complex vs high-mannose | **Yes.** High-mannose IgG is cleared faster and binds FcγR differently | needs verification | 34 | **Yes, bulk and single-cell** (0.108/0.138) |
-| `MAN2A2` | α-mannosidase II isoform | Complex vs high-mannose | Partly redundant with `MAN2A1` | 26 | **Bulk only** (0.054/0.062) |
-| `MGAT4A` | GlcNAc-transferase IVa; **tri-antennary** branching | Branching | Yes, but **Fc glycans are predominantly biantennary**, so relevance to IgG Fc is limited | 11 | Bulk only |
-| `MGAT5` | GlcNAc-transferase V; **tetra-antennary** branching | Branching | Yes, but **largely irrelevant to Fc** for the same reason | 2.8 | Bulk only |
-| `B4GALT2` | β1,4-galactosyltransferase 2 | Galactosylation | Minor contributor relative to `B4GALT1` | 19 | Bulk only |
+| `MAN2A2` | α-mannosidase II isoform | Complex vs high-mannose | Partly redundant with `MAN2A1` | needs verification | 26 | **Bulk only** (0.054/0.062) |
+| `MGAT4A` | GlcNAc-transferase IVa; **tri-antennary** branching | Branching | Yes, but **Fc glycans are predominantly biantennary**, so relevance to IgG Fc is limited | not applicable | 11 | Bulk only |
+| `MGAT5` | GlcNAc-transferase V; **tetra-antennary** branching | Branching | Yes, but **largely irrelevant to Fc** for the same reason | not applicable | 2.8 | Bulk only |
+| `B4GALT2` | β1,4-galactosyltransferase 2 | Galactosylation | Minor contributor relative to `B4GALT1` | needs verification | 19 | Bulk only |
 | `SLC35C1` | **GDP-fucose** transporter into the Golgi | Substrate supply for `FUT8` | **Yes.** Loss causes leukocyte adhesion deficiency II via global hypofucosylation | needs verification | 26 | **Yes** |
-| `SLC35A2` | **UDP-galactose** transporter into the Golgi | Substrate supply for `B4GALT1` | **Yes** | 34 | **Yes** |
-| `IKZF1` | Transcription factor (Ikaros) | None directly; nominated by IgG-glycan GWAS/network studies | **Regulatory, not enzymatic.** Cannot be assigned a glycan feature | measured in Stage 7 | Expression only; **no mechanistic claim available** |
-| `RUNX1` | Transcription factor | As above | As above | measured | As above |
-| `RUNX3` | Transcription factor | As above | As above | measured | As above |
+| `SLC35A2` | **UDP-galactose** transporter into the Golgi | Substrate supply for `B4GALT1` | **Yes** | needs verification | 34 | **Yes** |
+| `WNT3` | Wnt ligand; **no glycosyltransferase activity** | **None directly.** Nominated as a B-cell candidate by one study (see §2.1) | **Not established.** PubMed: `WNT3`+IgG returns **2 records**, of which only PMID 42667654 concerns IgG glycans, against 9 for `B4GALT1`+IgG+galactosylation | GSE270270 only (PMID 42667654) | not measured | **No**; absent from the Stage 6 and Stage 7 panels |
+| `IKZF1` | Transcription factor (Ikaros) | None directly; nominated by IgG-glycan GWAS/network studies | **Regulatory, not enzymatic.** Cannot be assigned a glycan feature | needs verification | 651 counts (Stage 7) | Expression only; **no mechanistic claim available** |
+| `RUNX1` | Transcription factor | As above | As above | needs verification | 136 counts | Expression only; no mechanistic claim |
+| `RUNX3` | Transcription factor | As above | As above | needs verification | 420 counts | Expression only; no mechanistic claim |
 
 ## 2. What the matrix immediately rules out
 
@@ -42,6 +43,23 @@ memory** — see §3.
   association studies; no enzymatic step attaches to them. Expression differences in them are
   hypothesis-generating only.
 - **`MGAT2` is marginal in both assays** and should be reported as such, not as absent.
+
+### 2.1 `WNT3` is a single-study lead, not an established galactosylation gene
+
+`WNT3` was proposed as a priority alongside "the experimentally supported galactosylation pathway".
+**The matrix does not support that pairing.** `WNT3` encodes a Wnt ligand with no glycosyltransferase
+activity and no step in N-glycan biosynthesis. Searching PubMed, `WNT3`+IgG returns **two records**,
+and only one of those — PMID 42667654, the GSE270270 obesity paper — concerns IgG glycans at all.
+The control search `B4GALT1`+IgG+galactosylation returns nine.
+
+So `WNT3` is a candidate arising from one B-cell expression study, in obesity, by association.
+It can be looked at, but **it must be labelled as a single-study lead, not as experimentally
+supported**, and it cannot be put beside `B4GALT1` as though the evidence were comparable. It is
+also absent from both this project's measured panels, so investigating it means a new extraction.
+
+**Recommended priority instead: `B4GALT1` and `ST6GAL1`** — the galactosylation and sialylation
+steps that are genuinely established, measured in our ASCs, and the two traits GSE270270 itself
+quantifies, which makes them the only genes where our data and that study could ever be compared.
 
 ## 3. Column D is unfilled on purpose
 

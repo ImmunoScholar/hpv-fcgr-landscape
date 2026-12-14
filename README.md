@@ -71,6 +71,14 @@ strongest determinant of FcγRIIIa-mediated killing. Nothing here speaks to **Ig
 glycosylation: those glycans are made by plasma cells, which no cohort here recovers, and reading
 them needs mass spectrometry.
 
+**Which glycosylation genes can carry a claim.** `GLYCAN_EVIDENCE_MATRIX.md` scores sixteen genes
+on biochemical function, the Fc glycan feature each can affect, and whether we can actually measure
+it here. It demotes two genes this project had already reported: `MGAT4A` and `MGAT5` build tri- and
+tetra-antennary structures, and IgG Fc glycans are overwhelmingly biantennary, so their variation
+across B-cell states says little about Fc. `IKZF1`, `RUNX1` and `RUNX3` came from association
+studies and have no enzymatic step, so they generate hypotheses and nothing more. What survives:
+`FUT8`, `B4GALT1`, `ST6GAL1`, `MGAT1`, `MAN2A1` and the two Golgi sugar transporters.
+
 **Antibody-secreting cells.** In sorted plasma cells from HPV+ HNSCC (GSE149327, bulk RNA-seq),
 the enzymes single-cell data could not reach are measured properly. `FUT8` and `ST6GAL1` are
 abundant in every sample. The pattern runs against expectation: ASCs carry the *lowest* expression

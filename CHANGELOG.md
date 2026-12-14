@@ -872,3 +872,25 @@ subjects: 4 lean / 4 obese / 4 obese+T2D, with IgG galactosylation and sialylati
 same subjects). **Individual glycan values are NOT in GEO** — expression matrices only, so they
 must come from the paper's supplement. The cohort is obesity, not cancer. The "Wiggins study" was
 named without an identifier and **has not been located or verified**; nothing relies on it.
+
+## D-27 — matrix table repaired; WNT3 assessed and declined as a priority
+
+**Date:** 2026-12-14. Six matrix rows were missing their column D cell, misaligning the
+human-study and expression columns (`MGAT2`, `MAN2A2`, `MGAT4A`, `MGAT5`, `B4GALT2`, `SLC35A2`,
+plus the three transcription factors). All rows now carry seven cells. README updated to reference
+the matrix and the narrower interpretation.
+
+**`WNT3` was proposed as the next priority "alongside the experimentally supported galactosylation
+pathway". Checked, and that pairing does not hold.** `WNT3` encodes a Wnt ligand with no
+glycosyltransferase activity and no step in N-glycan biosynthesis. PubMed `WNT3`+IgG returns **2
+records**, only one of which (PMID 42667654, the GSE270270 obesity paper) concerns IgG glycans;
+the control `B4GALT1`+IgG+galactosylation returns 9. It is added to the matrix as a **single-study
+association lead**, explicitly not as experimentally supported, and it is absent from both measured
+panels.
+
+**Recommended priority instead: `B4GALT1` and `ST6GAL1`** — established enzymology, measured in our
+ASCs, and the two traits GSE270270 actually quantifies, making them the only genes where our data
+and that study are comparable at all.
+
+The unverified "Wiggins" reference remains unverified and unused; agreed it must not enter a
+manuscript without exact publication details.
