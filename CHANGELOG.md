@@ -843,3 +843,32 @@ summaries here are sensitive to that single sample.
 
 **Stage 7's premise held:** `FUT8` 734–2,150 and `ST6GAL1` 9,623–44,301 counts in every ASC, where
 Stage 6 had 0.028 and 0.053 detection and declared both not evaluable.
+
+## D-26 — transcript–glycan evidence matrix; two Stage 7 genes demoted
+
+**Date:** 2026-12-14. See `GLYCAN_EVIDENCE_MATRIX.md`. **Direction: this REMOVES genes from
+interpretation; it adds none.**
+
+Sixteen genes assessed on biochemical function, the Fc glycan feature they can affect, whether the
+link is established, measured ASC expression (Stage 7) and measured evaluability (Stage 6 detection
+rates).
+
+**It immediately demotes two genes this project already reported.** `MGAT4A` and `MGAT5` build
+tri- and tetra-antennary structures, while **IgG Fc glycans are overwhelmingly biantennary**, so
+their striking variation across B-cell states in Stage 7 (`MGAT5` 2.8 vs 58 CPM) says little about
+Fc. `MGAT3` is mechanistically important but too low to interpret (4.8 CPM; 0.000 single-cell
+detection). `IKZF1`, `RUNX1` and `RUNX3` were nominated by association studies and have no
+enzymatic step, so they cannot carry a glycan claim at all.
+
+**Genes that can bear weight:** `FUT8`, `B4GALT1`, `ST6GAL1`, `MGAT1`, `MAN2A1`, `SLC35C1`,
+`SLC35A2`.
+
+**Column D — whether a human study measured both expression and IgG glycans — is left unfilled
+deliberately.** Filling it from memory would put unverifiable citations in a document whose purpose
+is to prevent unsupported claims.
+
+**GSE270270 verified as the one real bridge candidate** (PMID 42667654, B-cell RNA-seq, 12
+subjects: 4 lean / 4 obese / 4 obese+T2D, with IgG galactosylation and sialylation measured in the
+same subjects). **Individual glycan values are NOT in GEO** — expression matrices only, so they
+must come from the paper's supplement. The cohort is obesity, not cancer. The "Wiggins study" was
+named without an identifier and **has not been located or verified**; nothing relies on it.
