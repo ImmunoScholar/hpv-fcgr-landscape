@@ -1,6 +1,7 @@
 # Stage 9 checkpoint — is the `FCGR2B` increase a composition artefact?
 
-**Verdict: `NOT EXPLAINED BY COMPOSITION`, with one caveat about how the strata behaved.**
+**Verdict: `RESTRICTED TO THE MONOCYTE-LIKE STRATUM`. The compositional explanation is made less
+likely, not excluded.**
 
 **Within a single marker-matched stratum, `FCGR2B` is still 6.46-fold higher in tumour than blood,
 in 21 of 21 patients** (p = 9.54 × 10⁻⁷, dz = +2.58, mean diff +2.691 log2, substantive by the
@@ -9,12 +10,18 @@ D-14 floor). Median cells per patient: 534 blood, 237 tumour.
 ## 1. What this settles
 
 The threat was that Stage 3's `MONO_MAC` class pools blood monocytes with tumour macrophages, so
-the 9.18-fold increase might restate the fact that tumours contain macrophages. **It does not.**
-Holding marker profile constant, the increase persists at 6.46-fold with the same 21/21 unanimity.
+the 9.18-fold increase might restate the fact that tumours contain macrophages. **Within the
+monocyte-like stratum it is not explained that way:** holding marker profile constant, the increase
+persists at 6.46-fold with the same 21/21 unanimity.
 
-**The drop from 9.18 to 6.46 is informative.** Roughly a third of the original fold change is
-attributable to compositional differences between compartments; the remaining two thirds are not.
-The honest statement is that composition contributes but does not explain the finding.
+**But the pre-registration specified two strata and only one was evaluable**, so the compositional
+explanation is **not ruled out** — nothing here covers macrophage-like cells.
+
+**The earlier claim that composition accounts for about a third of the effect is withdrawn.** On
+the log2 scale the paired difference falls from 3.199 to 2.691, a reduction of **0.51 log2, or 16%**
+of the original — not a third. More importantly, **the two numbers are not a decomposition.** They
+are computed on different cell subsets under the same normalisation, so their difference cannot be
+assigned to composition at all. **No quantified compositional fraction is claimed.**
 
 ## 2. The caveat: the stratification did not separate two populations
 
@@ -32,8 +39,9 @@ within the dominant stratum. That still answers the compositional question — t
 compared are transcriptionally matched on ten markers — but it does **not** establish anything
 about macrophage-like cells, which this analysis cannot see.
 
-A corrected version would z-score each marker set across cells before comparing, or assign strata
-by relative rank rather than absolute mean. **That threshold is not changed retrospectively here.**
+A corrected version z-scores each marker set across cells before comparing. **The original is not
+changed retrospectively** — it stands as the first analysis, with the corrected version reported
+separately in `scripts/strata_z_test.py` output (Stage 9b).
 
 ## 3. Limits
 
@@ -47,7 +55,49 @@ by relative rank rather than absolute mean. **That threshold is not changed retr
 
 ## 4. Effect on the headline
 
-The Stage 3 finding survives its most serious challenge. Reported hereafter as: **`FCGR2B`
-transcript abundance is substantially higher in tumour myeloid cells than in paired blood,
-9.18-fold overall and 6.46-fold within marker-matched cells, in 21 of 21 patients** — with the
-composition contribution stated, and still one cohort, transcript-level, unreplicated.
+Reported hereafter as: **`FCGR2B` transcript abundance is substantially higher in tumour myeloid
+cells than in paired blood — 9.18-fold overall, and 6.46-fold within the monocyte-like stratum, in
+21 of 21 patients.** The compositional explanation is made less likely but is not excluded, since
+the macrophage-like stratum was unevaluable. One cohort, transcript-level, unreplicated.
+
+**Also to be stated:** `FCGR2B` expression in HNSCC tumour myeloid cells is already described in
+the literature. What is added here is a paired within-patient quantification, not a new mechanism.
+
+---
+
+# Stage 9b — corrected classification (added 2026-12-14)
+
+**Verdict: `NOT EXPLAINED BY COMPOSITION`. The pre-registered two-stratum condition is met.**
+
+Marker scores z-scored across cells before assignment, so strata reflect **relative enrichment**
+rather than absolute transcript abundance. Stage 9 above is unchanged and stands as the first
+analysis.
+
+| Stratum | patients | mean diff (log2) | fold | dz | p | up | verdict |
+|---|---|---|---|---|---|---|---|
+| monocyte-like | **21** | +3.561 | **11.80×** | +3.07 | 9.54 × 10⁻⁷ | **21/21** | substantive |
+| macrophage-like | **21** | +2.842 | **7.17×** | +3.11 | 9.54 × 10⁻⁷ | **21/21** | substantive |
+
+Median cells per patient: 338/181 (mono-like, blood/tumour) and 188/178 (mac-like). No unassigned
+cells.
+
+**`FCGR2B` is higher in tumour in both strata, in every patient, at substantive magnitude.** Per §4
+of the pre-registration this is the outcome under which the compositional explanation fails: the
+increase cannot be produced by a shift in the proportions of these two marker-defined populations,
+because it is present within each of them separately.
+
+The z-scoring fixed exactly the bias the Stage 9 checkpoint predicted — the raw-mean rule assigned
+essentially every cell to the monocyte-like set because `S100A8`/`S100A9` dominate it.
+
+**What this still does not do.** Z-scoring assigns cells by **relative** marker enrichment, which
+partitions the compartment but does not demonstrate that two discrete populations exist. The claim
+is therefore about **composition as an explanation**, not about cell identity — `CHANGELOG.md` D-1
+stands, and "macrophage-like" means "scored higher on that marker set".
+
+**No compositional fraction is claimed.** The stratified fold changes (11.80 and 7.17) are computed
+on different cell subsets from the unstratified 9.18 and are not a decomposition of it.
+
+**Unchanged:** transcript abundance only; one cohort; unreplicated; CD45-sorted; cross-sectional;
+`FCGR2B` blood detection is low, so detection rates must accompany any fold change. And `FCGR2B`
+expression in HNSCC tumour myeloid cells is already in the literature — the contribution here is
+the paired within-patient quantification.

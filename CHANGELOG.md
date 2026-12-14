@@ -985,3 +985,29 @@ comparison. It still answers the compositional question, since the compared cell
 markers, but **nothing here covers macrophage-like cells.**
 
 **No monocyte-versus-macrophage identity claim is made** (D-1 stands).
+
+## D-31 — Stage 9b: both strata evaluable; composition does not explain the FCGR2B increase
+
+**Date:** 2026-12-14. See `STAGE9_COMPOSITION_CHECKPOINT.md` (Stage 9b section). **Direction: this
+strengthens the central result, so the method was corrected before the result was accepted, not
+after.**
+
+Marker scores z-scored across cells before stratum assignment, fixing the bias the Stage 9
+checkpoint had already identified (raw means favoured the monocyte set because `S100A8`/`S100A9`
+dominate it). Stage 9 is retained unchanged as the first analysis.
+
+**Both pre-registered strata are now evaluable at 21 patients each, and `FCGR2B` is higher in
+tumour in 21 of 21 patients in both:** monocyte-like +3.561 log2 (11.80-fold, dz = +3.07),
+macrophage-like +2.842 log2 (7.17-fold, dz = +3.11), both p = 9.54 × 10⁻⁷ and substantive by D-14.
+No unassigned cells.
+
+Per §4 of the pre-registration this is the outcome under which the compositional explanation fails:
+the increase is present **within each marker-defined population separately**, so it cannot arise
+from a shift in their proportions.
+
+**Limits retained:** z-scoring partitions by relative enrichment and does not establish that two
+discrete populations exist, so this concerns **composition as an explanation**, not cell identity
+(D-1 stands). **No compositional fraction is claimed** — the stratified fold changes are computed on
+different subsets from the unstratified 9.18 and are not a decomposition. Transcript only; one
+cohort; unreplicated. `FCGR2B` in HNSCC tumour myeloid cells is already described in the literature;
+the contribution is the paired within-patient quantification.
