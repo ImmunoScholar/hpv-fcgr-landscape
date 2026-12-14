@@ -132,6 +132,26 @@ inside both groups.
 **The effect is stronger in macrophage-like cells** (7.36× and 20/20, against 4.32× and 19/20), so
 the two are not equivalent. The increase is present in both and larger in one.
 
+## Deviation from the pre-registration, recorded
+
+**§3 of `STAGE9_COMPOSITION_PREREG.md` requires cells scoring zero on both marker sets to be
+reported as unassigned. Stage 9c does not implement that rule.** The script assigns every cell by
+`ifelse(zm > zo, "mac_like", "mono_like")` and then hard-sets `n_unassigned <- 0L`.
+
+Why it changed: against a **common reference**, a score of zero is no longer a neutral value — it is
+a position relative to the pooled mean, so "zero on both sets" stops being meaningful. Standardised
+scores are comparable, so every cell gets a side.
+
+**The consequence is that cells expressing neither marker set are forced into a stratum**, where
+Stage 9 and 9b would have set them aside. The reported `unassigned` count of 0 is therefore a
+property of the code, not an observation. A reviewer comparing the pre-registration with the script
+would be right to flag this, which is why it is stated here rather than reconciled quietly.
+
+**Sensitivity analysis not performed:** the common reference pools all cells, so samples with more
+cells weight it more heavily. A patient-balanced reference (equal weight per patient, or per
+patient-compartment) would test whether the state boundary moves. **This has not been run**, and the
+Stage 9c result should be read with that open.
+
 ## Three limits that survive Stage 9c
 
 1. **These are marker-defined partitions, not validated cell identities.** Each cell goes to

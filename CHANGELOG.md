@@ -1059,3 +1059,22 @@ Three limits recorded explicitly in the checkpoint, the second newly:
 Novelty position unchanged: `FCGR2B` in HNSCC tumour myeloid cells is already described. The
 contribution is the paired within-patient quantification and its persistence within shared
 marker-defined states.
+
+## D-34 — Stage 9c departs from its pre-registration on unassigned cells
+
+**Date:** 2026-12-14. **Direction: neutral to the result; it widens what is not controlled.**
+
+**§3 of `STAGE9_COMPOSITION_PREREG.md` requires cells scoring zero on both marker sets to be reported
+as unassigned. Stage 9c does not do this.** It assigns every cell with
+`ifelse(zm > zo, "mac_like", "mono_like")` and hard-sets `n_unassigned <- 0L`.
+
+Rationale: against a **common reference** a score of zero is not neutral but a position relative to
+the pooled mean, so "zero on both sets" loses meaning, and standardised scores give every cell a
+side. **Consequence: cells expressing neither marker set are forced into a stratum**, where Stages 9
+and 9b would have set them aside, and the reported unassigned count of 0 reflects the code rather
+than the data. Recorded rather than reconciled quietly, since a reviewer comparing script to
+pre-registration would otherwise flag an undocumented departure.
+
+**Sensitivity analysis not performed:** the reference pools all cells, so samples contributing more
+cells weight it more. A **patient-balanced reference** would test whether the state boundary shifts.
+Not run; the Stage 9c result should be read with that open.
