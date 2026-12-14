@@ -916,3 +916,47 @@ also matches `Obese_non_T2D`. Group labels are not used in any correlation, so n
 but the substring test should have been anchored.
 
 **Recommendation: drop `WNT3`.** Prioritise `B4GALT1` and `ST6GAL1`.
+
+## D-29 — corrections to Stages 7 and 8, the evidence matrix and the README
+
+**Date:** 2026-12-14. **Direction: every change below weakens or narrows a claim.**
+
+**Stage 8 relabelled `INCONCLUSIVE` and EXPLORATORY.** No separate dated pre-registration exists
+for it, so the script-header predictions carry no pre-registration status.
+
+**Two controls withdrawn as mislabelled.** H2 (`B4GALT1` vs `ST6GAL1`) was called an obligatory
+positive control; **sequential enzymology does not predict correlated transcript abundance**, so
+its rho = −0.063 is not evidence the design is broken. H3 (`WNT3` vs `MZB1`) called `MZB1`
+unrelated; `MZB1` has an established role in antibody secretion and ER folding and is a poor
+negative control. The earlier "the design cannot resolve co-expression" framing is withdrawn.
+
+**What stands: H1 is inconclusive and is not biological absence.** rho = −0.280 at n = 12.
+
+**The pooled correlation was the wrong statistic.** 4 lean / 4 obese / 4 obese+T2D; a pooled rho
+can reflect between-group differences rather than within-individual relationships. A corrected
+version needs per-group values, individual points shown, group adjustment, and TMM/logCPM or
+DESeq2/VST rather than plain CPM.
+
+**The WNT3 hypothesis was too narrow.** The published work shows `WNT3` overexpression reduces IgG
+galactosylation and sialylation, but **not consistently via `B4GALT1`** (modest decrease in
+HEK293FS, no change in ARH-77), pointing to non-canonical mechanisms. `WNT3` is withdrawn **only
+from the `B4GALT1` co-expression marker role**, not from the biological hypothesis.
+
+**Correction to D-26:** the glycan data are **not in the supplement**. The data-availability
+statement directs requests to the **corresponding author**. 11 derived glycan traits; qPCR covered
+more participants than RNA-seq, and matching must be asked about, not assumed.
+
+**Stage 7's "nine of thirteen" is qualified.** It includes `MGAT4A`, `MGAT5` and `MGAT3`, which the
+matrix demotes or marks uninterpretable, so it may not be read as a coordinated reduction in Fc
+glycosylation machinery. On the Fc-relevant panel the contrast is weaker: `B4GALT1`, `ST6GAL1`,
+`MAN2A1` lower in ASCs; `MGAT1`, `SLC35C1` higher; `FUT8`, `SLC35A2` flat.
+
+**Stage 7 identity limitation preserved**, not retrospectively amended: README now says "samples
+annotated as plasma cells" with the failed `SDC1` gate stated.
+
+**README wording narrowed throughout** to separate transcript abundance from protein abundance,
+glycan composition and FcγR function. Deviation count corrected from 21 to 28; Stage 8 and the
+evidence matrix added to the file list; the "every stage has a frozen pre-registration" claim
+corrected.
+
+**GSE270270 is an obesity cohort** and cannot validate an HPV-specific mechanism.

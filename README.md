@@ -17,18 +17,20 @@ whether the balance differs.
 
 ## What we found
 
-**The inhibitory receptor dominates the tumour.** We compared each patient against themselves
+**`FCGR2B` transcript abundance is far higher in tumour myeloid cells.** We compared each patient against themselves
 across the two compartments. `FCGR2B` runs **9.18-fold higher in tumour myeloid cells than in that
 same patient's blood**, in all 21 patients (p = 9.5 × 10⁻⁷). The activating receptors barely move,
 and they disagree with each other. `FCGR2A` is up 1.8-fold, `FCGR3A` down 1.6-fold, `FCGR1A` flat.
 
-Myeloid cells in an HNSCC tumour therefore sit in a state that favours inhibition. We predicted
+The transcriptional pattern is consistent with a greater inhibitory FcγR contribution in tumour
+myeloid cells. Protein abundance and receptor function are not established by this work. We predicted
 this before looking, from published work showing that tumour-associated macrophages are
 FcγRIIb-bright under hypoxia. It also matters in practice. FcγRIIb-high macrophages clear
 antibody-coated tumour cells poorly, which bears on why antibody-dependent mechanisms underperform
 here.
 
-**HPV status explains none of it.** This is the second finding. Across four independent cohorts
+**HPV status does not explain myeloid recoverability, and the data cannot establish whether it
+shifts the FcγR landscape.** This is the second finding. Across four independent cohorts
 it is also the firmer one. Whether you can recover myeloid cells from an HNSCC tumour at all comes
 down to study design rather than biology:
 
@@ -79,11 +81,11 @@ across B-cell states says little about Fc. `IKZF1`, `RUNX1` and `RUNX3` came fro
 studies and have no enzymatic step, so they generate hypotheses and nothing more. What survives:
 `FUT8`, `B4GALT1`, `ST6GAL1`, `MGAT1`, `MAN2A1` and the two Golgi sugar transporters.
 
-**Antibody-secreting cells.** In sorted plasma cells from HPV+ HNSCC (GSE149327, bulk RNA-seq),
+**Antibody-secreting cells.** In samples annotated as plasma cells from HPV+ HNSCC (GSE149327, bulk RNA-seq; the frozen identity
+gate failed on `SDC1`, though `XBP1`, `MZB1` and `PRDM1` support secretory identity),
 the enzymes single-cell data could not reach are measured properly. `FUT8` and `ST6GAL1` are
-abundant in every sample. The pattern runs against expectation: ASCs carry the *lowest* expression
-of nine of thirteen glycan-elaborating enzymes, while `MGAT1`, which initiates complex processing,
-is their highest. They look set up to start glycan processing rather than finish it. Four samples
+abundant in every sample. The pattern runs against expectation: on the Fc-relevant gene panel `B4GALT1`, `ST6GAL1` and
+`MAN2A1` are lower in ASCs while `MGAT1` is higher. What this means for IgG glycan structures is unknown. Four samples
 per cell state means no statistics, and transcript is still not glycan.
 
 **`FCGR3A` itself.** It is detected in more tumour myeloid cells while contributing less
@@ -93,8 +95,11 @@ separable population, so what drives the fall is unresolved.
 
 ## How the work is organised
 
-Each stage has a pre-registration frozen before its data was touched, and a checkpoint reporting
-what came back, pass or fail. `CHANGELOG.md` records 21 deviations. Six of those are errors we made
+Stages 1 to 7 each have a pre-registration frozen before their data was touched, and a checkpoint
+reporting what came back, pass or fail. **Stage 8 has no separate pre-registration and is labelled
+exploratory.** Throughout, the project distinguishes **transcript abundance** (measured here) from
+**protein abundance**, **glycan composition** and **FcγR function** — none of which this work
+establishes. `CHANGELOG.md` records 28 deviations. Several are errors we made
 and corrected, each stating first which way it moved the result. Thresholds are hard-coded in the
 scripts rather than passed as arguments, so they cannot drift.
 
@@ -107,6 +112,8 @@ STAGE4_PERCELL_*.md   FCGR3A follow-up, indeterminate
 STAGE5_REPLICATION_*  replication attempt, not evaluable
 STAGE6_GLYCO_*.md     glycan-processing enzymes, one signal
 STAGE7_ASC_*.md       enzymes in antibody-secreting cells, descriptive
+STAGE8_WNT3_*.md      WNT3-B4GALT1 cross-dataset check, inconclusive (exploratory)
+GLYCAN_EVIDENCE_MATRIX.md  which genes can carry a glycan claim
 scripts/              extraction, classification, frozen tests
 ```
 

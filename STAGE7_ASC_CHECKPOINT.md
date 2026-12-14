@@ -44,6 +44,15 @@ Median CPM by cell state:
 **I predicted ASCs would show higher glycosylation machinery than GC and activated B cells,
 reasoning from their expanded secretory apparatus. Nine of thirteen genes run the other way.**
 
+> **QUALIFIED 2026-12-14 by `GLYCAN_EVIDENCE_MATRIX.md`.** The "nine of thirteen" count includes
+> `MGAT4A` and `MGAT5`, which the matrix demotes because IgG Fc glycans are biantennary, and
+> `MGAT3`, which is too low to interpret. **It must not be presented as a coordinated reduction in
+> IgG Fc glycosylation machinery.** On the Fc-relevant panel only — `FUT8` 57/35/62, `B4GALT1`
+> 41/74/136, `ST6GAL1` 519/1430/754, `MGAT1` 257/188/166, `MAN2A1` 34/56/59, `SLC35A2` 34/45/31,
+> `SLC35C1` 26/9.9/16 (ASC/GC/activated CPM) — `B4GALT1`, `ST6GAL1` and `MAN2A1` are lower in ASCs,
+> `MGAT1` and `SLC35C1` higher, `FUT8` and `SLC35A2` flat. The directional contrast is weaker than
+> the original count implied.
+
 The pattern is coherent rather than noisy. `MGAT1`, which *initiates* complex N-glycan
 processing, is highest in ASCs. Almost every enzyme that *elaborates* the glycan downstream —
 branching (`MGAT4A`, `MGAT5`), galactosylation (`B4GALT1`), sialylation (`ST6GAL1`), mannose
